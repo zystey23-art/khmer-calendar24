@@ -1,0 +1,18 @@
+{
+  "firebase": {
+    "apiKey": "AIzaSyDsYGSWVPkhrbi8P1sK6vWsqu8lwZnqFZ8",
+    "authDomain": "khmer-calendar-fbfcc.firebaseapp.com",
+    "projectId": "khmer-calendar-fbfcc",
+    "storageBucket": "khmer-calendar-fbfcc.firebasestorage.app",
+    "messagingSenderId": "351606581978",
+    "appId": "1:351606581978:web:93ee38edb3b10a2ed793e3"
+  },
+  "oauth": {
+    "clientId": "351606581978-gergkjo05frbh392tskmhejft87d8pp1.apps.googleusercontent.com",
+    "redirectPort": 53682
+  },
+  "update": {
+    "owner": "zystey23-art",
+    "repo": "khmer-calendar24"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "name": "khmer-calendar",
+  "productName": "Khmer Calendar",
+  "version": "3.6.0",
+  "description": "ប្រតិទិនខ្មែរ — Khmer lunar calendar wallpaper",
+  "main": "src/main.js",
+  "author": "Khmer Calendar",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "@fontsource/battambang": "^5.3.1",
+    "@fontsource/noto-sans-khmer": "^5.3.1",
+    "@thyrith/momentkh": "^3.0.3",
+    "electron": "45.8.1",
+    "electron-builder": "26.18.0",
+    "esbuild": "^0.28.2",
+    "firebase": "^13.5.1"
+  },
+  "build": {
+    "appId": "kh.calendar.wallpaper",
+    "productName": "Khmer Calendar",
+    "directories": {
+      "buildResources": "build",
+      "output": "dist"
+    },
+    "files": [
+      "src/main.js",
+      "src/updater.js",
+      "src/preload.js",
+      "src/config.json",
+      "src/*.png",
+      "src/renderer/index.html",
+      "src/renderer/blank.html",
+      "src/renderer/styles.css",
+      "src/renderer/bundle.js",
+      "src/renderer/icon.png",
+      "src/renderer/fonts/**",
+      "package.json"
+    ],
+    "asar": true,
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.png",
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "runAfterFinish": true,
+      "createDesktopShortcut": true,
+      "shortcutName": "Khmer Calendar",
+      "artifactName": "Khmer-Calendar-Setup-Windows.${ext}"
+    },
+    "mac": {
+      "target": [
+        {
+          "target": "zip",
+          "arch": [
+            "arm64",
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.png",
+      "category": "public.app-category.productivity",
+      "identity": null,
+      "artifactName": "Khmer-Calendar-Mac-${arch}.${ext}"
+    },
+    "electronLanguages": [
+      "en-US"
+    ]
+  }
+}
